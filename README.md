@@ -1,21 +1,19 @@
-# Subhashree Sahu — Portfolio (Silk Ivory & Midnight Wisteria)
+# Subhashree Sahu
 
-Personal portfolio for **Subhashree Sahu**, Computational Biologist with 3+ years (3 years 3 months) across clinical oncology genomics (**4baseCare**, Bengaluru), single-cell & spatial transcriptomics (`10x Chromium/Visium`, `Seurat`, `Scanpy`, `Harmony`), bulk RNA-seq (`DESeq2`, `edgeR`, `limma`), `WGS/WES/cfDNA` variant calling, `ATAC-seq`, `ONT` long-read analysis, and reproducible `Nextflow`/`Docker`/`AWS` pipelines.
+Hi, I'm **Subhashree Sahu** — a Computational Biologist based in Bengaluru, India, currently working in precision oncology at **4baseCare**.
 
-## Design System & Architecture
+This repository holds my personal portfolio and CV website, sharing my work across clinical genomics, single-cell and spatial transcriptomics, bulk RNA-seq, variant interpretation, and reproducible omics workflows.
 
-Zero-build static portfolio engineered for GitHub Pages (`https://datguysaurabh.github.io/SubhashreeTech.github.io/`) combining the **latest editorial/Bento layout** with the **theme and graphics from commit `029bae6`** (*Silk Ivory* & *Midnight Wisteria*):
+## What You'll Find
 
-- **Light Mode (Silk Ivory)**: `#FAF7F2`, `#F3EEF6`, `#FFFFFF`, sage `#EDF5EF`, peach `#FCF1EB`, periwinkle `#EFF1FA`, rose accent `#9A556B`, `#1F1D2B` text, `#E5DDEA` borders.
-- **Dark Mode (Midnight Wisteria)**: `#14121D`, `#181523`, `#1B1827`, elevated `#231F32`, rose accent `#E9A6BA`, sage `#9EDAC0`, periwinkle `#B4BDF8`, peach `#F5C0A2`, `#F6F2FA` text, `#2F2941` borders.
-- **Typography**: `Fraunces` (editorial display headings with italic accents), `Plus Jakarta Sans` (UI & body), `JetBrains Mono` (technical metadata).
-- **Latest Layout**: Hero snapshot panel, `About` profile & methodology pillars, asymmetric `Research Projects` Bento Grid, `Single-Cell Explorer` + linked `Workbench`, reference-traced `India Research Journey Map`, open vertical `Career Timeline`, dedicated `Teaching` index, 6-domain `Technical Skills`, `Education & Honors`, and `Contact`.
-- `assets/` — `029bae6` pastel hero artwork (`og-pastel-cover.jpg`, `og-pastel-dark.jpg`), cellular glass artwork (`cell-art.jpg`, `cell-art-dark.jpg`), India state border overlays (`india-states-light.png`, `india-states-dark.png`), `favicon.svg`, and PNG icons.
+- **About & Research Focus** — Bridging classical zoology with modern clinical genomics and multi-omics.
+- **Projects & Case Studies** — Highlights from my dissertation at NIBMG, work at PdxNucleus LLP, and oncology genomics.
+- **Single-Cell Explorer & India Journey Map** — Interactive views of my research areas and the institutes where I have studied, worked, and taught.
+- **Experience, Teaching & Education** — My career timeline, hands-on RNA-seq workshops across 5 institutes, degrees, and certifications.
+- **Resume** — You can download my latest CV directly from [Sahu_Subhashree_Resume.pdf](Sahu_Subhashree_Resume.pdf).
 
-## Local Preview
+## Connect
 
-```sh
-python3 -m http.server 8081
-```
-
-Open `http://localhost:8081`.
+- **GitHub:** [github.com/SubhashreeTech](https://github.com/SubhashreeTech)
+- **LinkedIn:** [linkedin.com/in/subhashree-sahu-9a93b8244](https://www.linkedin.com/in/subhashree-sahu-9a93b8244/)
+- **Email:** [subhashreesahu975@gmail.com](mailto:subhashreesahu975@gmail.com)
